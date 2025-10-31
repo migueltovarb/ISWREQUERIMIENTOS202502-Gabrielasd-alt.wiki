@@ -1,5 +1,8 @@
+
+***
 # Proyecto de Sistemas de Pedidos para Restaurante
-## Introducción 
+
+## Presentación
 
 En el presente documento podra observar el comportamiento del software relacionado con el sistema de pedidos 
 se detalla especificamente el funcionamiento, la interfaz, y el manual de uso para cada parte involucrada en 
