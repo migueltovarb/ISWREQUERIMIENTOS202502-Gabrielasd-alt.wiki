@@ -11,4 +11,3 @@ en el dia a dia del restaurante. La herramienta mas conveniente a usar es el sof
 nos permite terner un programa creado a la medida de los clientes que requieren solución a problemas cotidianos,
 con esto damos paso al documento en donde se observara a detalle con diagramas de flujo, diagramas de clases e 
 imagenes de similitud que nos dan a comprender la apariencia y funcionamiento del software.
-a continuación vera la TABLA DE CONTENIDOS.
