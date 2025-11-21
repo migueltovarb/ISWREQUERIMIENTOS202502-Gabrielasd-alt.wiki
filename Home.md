@@ -18,13 +18,12 @@ imagenes de similitud que nos dan a comprender la apariencia y funcionamiento de
 
 A continuación tendremos un recuadro para navegar atravez de los numerales
 
-| Navegar atraves de la wiki |
-| -- |
-| [Home](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki) |
-| [1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/1.-Introducci%C3%B3n) |
-| [2. Descripción General](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/2.-Descripci%C3%B3n-General) |
-| [3. Requerimientos Externos de interfaz](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/3.-Requerimientos-Externos-de-Interfaz) |
-| [4. System features](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/4.-System-Features)
-| [5. Otros requerimientos no funcionales](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/5.-Otros-Requisitos-No-Funcionales)
+| Numerales del proyecto | Contenido |
+| -- | -- |
+| [1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/1.-Introducci%C3%B3n) | Propositos, Convenciones, Audiencia y Sugerencias, Alcance del producto |
+| [2. Descripción General](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/2.-Descripci%C3%B3n-General) | Perspectiva del producto, Funciones del producto, Tipos de usuario, Entorno operativo, Restricciones, Guia del uso, Supuesto dependencias |
+| [3. Requerimientos Externos de interfaz](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/3.-Requerimientos-Externos-de-Interfaz) | Interfaz de usuario, Interfaz de hardware, Interfaz de software, Interfaz de comunicación |
+| [4. Caracteristicas del Sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/4.-System-Features)| Requisitos cliente, Trabajador, Administrador, Gestión de reportes. |
+| [5. Otros requerimientos no funcionales](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/5.-Otros-Requisitos-No-Funcionales) | Requisitos no funcionales, Objetivos del negocio, Restricciones del negocio, Restricciones tecnologicas, Requisitos significativos de ARQ
 
 
