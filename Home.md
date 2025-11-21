@@ -8,7 +8,7 @@ Facultad de ingenieria
 
 ## Presentación
 
-En el presente documento podra observar el comportamiento del software relacionado con el sistema de pedidos 
+Podra observar el comportamiento del software relacionado con el sistema de pedidos 
 se detalla especificamente el funcionamiento, la interfaz, y el manual de uso para cada parte involucrada en 
 el uso del programa, se creo para ayudar a la automatización de tareas realizadas, para mejorar la eficiencia 
 en el dia a dia del restaurante. La herramienta mas conveniente a usar es el software de programación pues 
