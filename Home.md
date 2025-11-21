@@ -26,4 +26,6 @@ A continuación tendremos un recuadro para navegar atravez de los numerales
 | [4. Caracteristicas del Sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/4.-System-Features)| Requisitos cliente, Trabajador, Administrador, Gestión de reportes. |
 | [5. Otros requerimientos no funcionales](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-Gabrielasd-alt/wiki/5.-Otros-Requisitos-No-Funcionales) | Requisitos no funcionales, Objetivos del negocio, Restricciones del negocio, Restricciones tecnologicas, Requisitos significativos de ARQ
 
-
+* Autor: Gabriel Sebastian Meneses Figueroa
+* Correo institucional: gabriel.meneses@campusucc.com
+* Programa: Ingenieria de Software
